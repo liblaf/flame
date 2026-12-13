@@ -34,7 +34,7 @@ dependencies = [
   "liblaf-melon>=1.2.0",
   "numpy>=2",
   "pooch>=1",
-  "pytorch3d==0.7.9+d9839a9pt2.12.0cu132",
+  "pytorch3d==0.7.9+pt2.10.0cu130",
   "pyvista>=0.48",
   "smplx>=0.1",
   "torch==2.12.1",
